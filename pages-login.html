@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Pages / Login</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Vendor CSS Files -->
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"> -->
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <!-- <link href="assets/vendor/quill/quill.snow.css" rel="stylesheet">
+  <link href="assets/vendor/quill/quill.bubble.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/simple-datatables/style.css" rel="stylesheet"> -->
+  <link href="assets/css/login-style.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="login-17">
+    <div class="container-fluid">
+        <div class="row login-box">
+            <div class="col-lg-6 bg-img">
+                <div class="info clearfix">
+                    <h1><small>Welcome to </small><br><span>District Magistrate Office (Nadia)</span></h1>                    
+                </div>
+            </div>
+            <div class="col-lg-6 form-section clip-home">
+                <div class="form-inner">
+                    <a href="#" class="logo">
+                        <img src="assets/img/logo.png" alt="logo">
+                        <!-- <span class="d-none d-lg-block">
+                          <h2 class="site_name_english mb-0 mt-3"><strong lang="bn" class="site_name_regional">নদীয়া</strong><br>Nadia</h2>
+                        </span> -->
+                    </a>
+                    <h3>Sign Into Your Account</h3>
+                    <form action="#" method="GET">
+                        <div class="form-group form-box">
+                            <input type="name" name="name" class="form-control" placeholder="User Name" required>
+                            <i class='bx bx-user'></i>
+                        </div>
+                        <div class="form-group form-box">
+                            <input type="password" name="password" class="form-control" placeholder="Password" required>
+                            <i class='bx bx-lock'></i>
+                        </div>
+                        <div class="form-group form-box">
+                            <div class="row">
+                              <div class="col-lg-5">
+                                <input type="text" name="captcha" class="form-control" required>
+                              </div>
+                              <div class="col-lg-1 p-lg-2">
+                                <a href="#"><img src="assets/img/refresh-button.png" alt="" class="w-100"></a>
+                              </div>
+                              <div class="col-lg-4">
+                                <img src="assets/img/captcha.png" alt="captcha" class="w-100">
+                              </div>
+                            </div>
+                        </div>
+
+                        <!-- <div class="checkbox form-group form-box">
+                            <div class="form-check checkbox-theme">
+                                <input class="form-check-input" type="checkbox" value="" id="rememberMe">
+                                <label class="form-check-label" for="rememberMe">
+                                    Remember me
+                                </label>
+                            </div>
+                            <a href="forgot-password.html" class="forgot-password">Forgot Password</a>
+                        </div> -->
+                        <div class="form-group">
+                          <a type="submit" class="btn-md btn-theme w-100" href="#">Login</a>
+                        </div>
+
+                        <!-- <div class="extra-login form-group clearfix">
+                          <span>Or Login With</span>
+                        </div>  -->
+                    </form>
+                    <div class="clearfix"></div>
+                    <p>Don't have an account? <a href="register.html" class="thembo text-primary"><b> Register Here</b></a></p>
+                    <div class="credits text-center pt-4">
+                      © Nadia District Administration, <br>Designed by <a href="https://www.albatrossoft.com">Albatross Softwere Services Pvt. Ltd.</a>
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+  <!-- <main class="login-bg">
+    <div class="container">
+      <section class="section register min-vh-100 d-flex flex-column align-items-center justify-content-center py-4">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-5 col-md-6 d-flex flex-column align-items-center">
+              <div class="d-flex justify-content-center pb-4 flex-column align-items-center">
+                <a href="index.html" class="logo d-flex align-items-center w-auto">
+                  <img src="assets/img/logo.png" alt="">
+                  <span class="d-none d-lg-block">                    
+                    <h1 class="site_name_english mb-0 mt-3"><strong lang="bn" class="site_name_regional">নদীয়া</strong><br>Nadia</h1>
+                  </span>                  
+                </a>                
+              </div>
+              <div class="card mb-0">
+                <div class="card-body">                  
+                  <div class="pb-4 pt-2"> 
+                    <h5 class="card-title text-center pb-0 fs-5">Welcome to <b>Zila Parishad (Nadia)</b></h5>                   
+                    <h6 class="text-center text-primary">Enter your username & password to login</h6>
+                  </div>
+                  <form class="row g-3 needs-validation" novalidate>
+                    <div class="col-12">
+                      <label for="yourUsername" class="form-label">Username</label>
+                      <div class="input-group has-validation">
+                        <span class="input-group-text" id="inputGroupPrepend"><i class='bx bxs-user'></i></span>
+                        <input type="text" name="username" class="form-control" id="yourUsername" required>
+                        <div class="invalid-feedback">Please enter your username.</div>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <label for="yourPassword" class="form-label">Password</label>
+                      <div class="input-group has-validation">
+                        <span class="input-group-text" id="inputGroupPrepend"><i class='bx bxs-lock-open'></i></span>
+                        <input type="password" name="password" class="form-control" id="yourPassword" required>
+                        <div class="invalid-feedback">Please enter your password!</div>
+                      </div>
+                    </div>
+                    <div class="col-12 captcha">
+                      <label class="form-label">Captcha</label>
+                      <div class="row">
+                        <div class="col-lg-5">
+                          <input type="text" name="captcha" class="form-control" required>
+                        </div>
+                        <div class="col-lg-1 p-lg-2">
+                          <img src="assets/img/refresh-button.png" alt="" class="w-100">
+                        </div>
+                        <div class="col-lg-4">
+                          <img src="assets/img/captcha.png" alt="captcha" class="w-80">
+                        </div>
+                      </div>
+                      <div class="invalid-feedback col-12">Please enter captcha code</div>
+                    </div>
+                    <div class="col-12">
+                      <button class="btn btn-success w-100" type="submit">Login</button>
+                    </div>
+                  </form>
+                  <div class="credits text-center pt-4">
+                    © Nadia District Administration, <br>Designed by <a href="https://www.albatrossoft.com">Albatross Softwere Services Pvt. Ltd.</a>
+                  </div>
+                </div>
+              </div>              
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main> -->
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="assets/vendor/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/chart.js/chart.umd.js"></script>
+  <script src="assets/vendor/echarts/echarts.min.js"></script>
+  <script src="assets/vendor/quill/quill.min.js"></script>
+  <script src="assets/vendor/simple-datatables/simple-datatables.js"></script>
+  <script src="assets/vendor/tinymce/tinymce.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

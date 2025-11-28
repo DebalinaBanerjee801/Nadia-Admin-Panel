@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Nadia DM Office</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="assets/vendor/simple-datatables/style.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- ======= Header ======= -->
+    <header id="header" class="header fixed-top d-flex align-items-center">
+      <div class="d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <img src="assets/img/logo2.png" alt="">
+          <span class="logo_text">District Magistrate Office (Nadia)</span>
+          <!-- <span class="d-none d-lg-block">NiceAdmin</span> -->
+        </a>
+        <i class="bi bi-list toggle-sidebar-btn"></i>
+      </div>
+      <nav class="header-nav ms-auto">
+        <ul class="d-flex align-items-center">
+          <li class="nav-item dropdown pe-3">
+            <a class="nav-link nav-profile d-flex align-items-center pe-0" href="#" data-bs-toggle="dropdown">
+              <i class="bi bi-person"></i>
+              <span class="d-none d-md-block dropdown-toggle ps-2">User</span>
+            </a>
+            <!-- End Profile Iamge Icon -->
+            <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow profile">
+              <li>
+                <a class="dropdown-item d-flex align-items-center" href="#">
+                  <i class="bi bi-box-arrow-right"></i>
+                  <span>Sign Out</span>
+                </a>
+              </li>
+            </ul>
+            <!-- End Profile Dropdown Items -->
+          </li>
+          <!-- End Profile Nav -->
+        </ul>
+      </nav>
+      <!-- End Icons Navigation -->
+    </header>
+    <!-- End Header -->
+    <!-- ======= Sidebar ======= -->
+    <aside id="sidebar" class="sidebar">
+      <ul class="sidebar-nav" id="sidebar-nav">
+        <li class="nav-item">
+          <a class="nav-link " href="index.html">
+            <i class="bi bi-grid"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link collapsed" data-bs-target="#components-nav" data-bs-toggle="collapse" href="#">
+            <i class="bi bi-menu-button-wide"></i>
+            <span>15th Finance Commission</span>
+            <i class="bi bi-chevron-down ms-auto"></i>
+          </a>
+          <ul id="components-nav" class="nav-subcontent collapse " data-bs-parent="#sidebar-nav">
+            <li>
+              <a href="#" class="nav-link">
+                <i class="bi bi-receipt-cutoff"></i>
+                <span>Scematic Report</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link collapsed" data-bs-target="#under-menu" data-bs-toggle="collapse">
+                <i class="bi bi-joystick"></i>
+                <span>MIS</span>
+                <i class="bi bi-chevron-down ms-auto"></i>
+              </a>
+              <ul id="under-menu" class="nav-content collapse" data-bs-parent="#components-nav">
+                <li>
+                  <a href="#" class="nav-link">
+                    <i class="bi bi-filter-left"></i>
+                    <span>Zila Parishad</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">
+                    <i class="bi bi-filter-left"></i>
+                    <span>Panchayat Samiti</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">
+                    <i class="bi bi-filter-left"></i>
+                    <span>Gram Panchayat</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">
+                    <i class="bi bi-filter-left"></i>
+                    <span>Sectoral Report</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link collapsed" data-bs-target="#under-menu2" data-bs-toggle="collapse">
+                <i class="bi bi-box-seam"></i>
+                <span>Project</span>
+                <i class="bi bi-chevron-down ms-auto"></i>
+              </a>
+              <ul id="under-menu2" class="nav-content collapse" data-bs-parent="#components-nav">
+                <li>
+                  <a href="#" class="nav-link">
+                    <i class="bi bi-filter-left"></i>
+                    <span>Create Project</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">
+                    <i class="bi bi-filter-left"></i>
+                    <span>Edit Project</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">
+                    <i class="bi bi-filter-left"></i>
+                    <span>RA Bill</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+            <i class="bi bi-signpost-2"></i>
+            <span>Pathashree - 2023</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+            <i class="bi bi-bag-plus"></i>
+            <span>Health Department</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+    <!-- End Sidebar-->
+    <main id="main" class="main">
+      <div class="pagetitle">
+        <h1>Create Projects</h1>
+      </div>
+      <!-- End Page Title -->
+      <div class="row mt-2">
+        <!-- Left side columns -->
+        <div class="col-lg-12">
+          <div class="card">
+            <div class="card-body">
+              <div class="row pt-4">
+                <div class="col-lg-4">
+                  <label>Creator Name</label>
+                  <input type="text" class="form-control" name="">
+                </div>
+                <div class="col-lg-4">
+                  <label>PIA</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected="">Choose </option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+                <div class="col-lg-4">
+                  <label>Financial Year</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected="">Choose </option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+              </div>
+              <div class="row pt-4 mt-2">
+                <div class="col-lg-4">
+                  <label>Department / Scheme / Fund</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected="">Choose </option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+                <div class="col-lg-4">
+                  <label>Fund Sub Type</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected="">Choose </option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+                <div class="col-lg-4">
+                  <label>Focus area</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected="">Choose </option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+              </div>
+              <div class="row pt-4 mt-2">
+                <div class="col-lg-4">
+                  <label>Scheme Name</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected="">Choose </option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+                <div class="col-lg-4">
+                  <label>Activity Code</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected="">Choose </option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+                <div class="col-lg-4">
+                  <label>Amount</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected="">Choose </option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+              </div>
+              <div class="row pt-4 mt-2">
+                <div class="col-lg-4">
+                  <label>Tender Floted</label>
+                  <div class="col-lg-12">
+                    <div class="form-check form-check-inline">
+                      <input type="radio" class="custom-control-input" onclick="javascript:yesnoCheck();" name="yesno" id="yesCheck" value="customEx">
+                      <label class="custom-control-label" for="">Yes</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input type="radio" class="custom-control-input" onclick="javascript:yesnoCheck();" name="yesno" id="noCheck" value="customEx">
+                      <label class="custom-control-label" for="">No</label>
+                    </div>
+                  </div>
+                </div>
+                <div class="row form-group" id="ifYes" style="display:none">
+                  <div class="col-lg-4">
+                    <label class="col-form-label">Tender Opening Date </label>
+                    <input type="date" class="form-control" />
+                  </div>
+                  <div class="col-lg-4">
+                    <label class="col-form-label">Tender Call </label>
+                    <input type="date" class="form-control" />
+                  </div>
+                  <div class="col-lg-4">
+                    <label class=" col-form-label">Work order issued ? </label>
+                    <div class="col-lg-12">
+                      <div class="form-check form-check-inline">
+                        <input type="radio" class="custom-control-input" onclick="javascript:yesnoCheck2();" name="yesno" id="yesCheck2" value="customEx">
+                        <label class="custom-control-label" for="">Yes</label>
+                      </div>
+                      <div class="form-check form-check-inline">
+                        <input type="radio" class="custom-control-input" onclick="javascript:yesnoCheck2();" name="yesno" id="noCheck2" value="customEx">
+                        <label class="custom-control-label" for="">No</label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row form-group" id="ifYes2" style="display:none">
+                  <div class="col-lg-4">
+                    <label class="col-form-label">Work Order Issue Date </label>
+                    <input type="date" class="form-control" />
+                  </div>
+                  <div class="col-lg-4">
+                    <label class="col-form-label">Agency Name </label>
+                    <input type="text" class="form-control" />
+                  </div>
+                  <div class="col-lg-4">
+                    <label class=" col-form-label">Agency Contact Number </label>
+                    <input type="text" class="form-control" />
+                  </div>
+                  <div class="col-lg-4">
+                    <label class="col-form-label">Work Order Amount </label>
+                    <input type="text" class="form-control" />
+                  </div>
+                  <div class="col-lg-4">
+                    <label class="col-form-label">Expected Date of Completion </label>
+                    <input type="date" class="form-control" />
+                  </div>
+                  <div class="col-lg-4">
+                    <label class=" col-form-label">Work Progress </label>
+                    <input type="text" class="form-control" />
+                  </div>
+                </div>
+                <div class="col-lg-12 mt-3 text-end">
+                  <a class="btn btn-primary" href="#" role="button">Apply Filter</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Right side columns -->
+        </section>
+    </main>
+    <!-- End #main -->
+    <!-- ======= Footer ======= -->
+    <footer id="footer" class="footer">
+      <div class="copyright"> &copy; Copyright <strong>
+          <span>NiceAdmin</span>
+        </strong>. All Rights Reserved </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/nice-admin-bootstrap-admin-html-template/ --> Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </footer>
+    <!-- End Footer -->
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center">
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/apexcharts/apexcharts.min.js"></script>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/chart.js/chart.umd.js"></script>
+    <script src="assets/vendor/echarts/echarts.min.js"></script>
+    <script src="assets/vendor/quill/quill.min.js"></script>
+    <script src="assets/vendor/simple-datatables/simple-datatables.js"></script>
+    <script src="assets/vendor/tinymce/tinymce.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <!-- Template Main JS File -->
+    <script src="assets/js/main.js"></script>
+    <script type="text/javascript">
+      function yesnoCheck() {
+        if (document.getElementById('yesCheck').checked) {
+          document.getElementById('ifYes').style.display = 'flex';
+        } else document.getElementById('ifYes').style.display = 'none';
+      }
+
+      function yesnoCheck2() {
+        if (document.getElementById('yesCheck2').checked) {
+          document.getElementById('ifYes2').style.display = 'flex';
+        } else document.getElementById('ifYes2').style.display = 'none';
+      }
+    </script>
+  </body>
+</html>

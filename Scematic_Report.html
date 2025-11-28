@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Nadia DM Office</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/dataTables.bootstrap5.min.css">
+  <link rel="stylesheet" href="assets/css/responsive.bootstrap5.min.css">
+  <!-- <link href="assets/vendor/simple-datatables/style.css" rel="stylesheet"> -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ======= Header ======= -->
+<header id="header" class="header fixed-top d-flex align-items-center">
+  <div class="d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-flex align-items-center">
+      <img src="assets/img/logo2.png" alt=""><span class="logo_text">District Magistrate Office (Nadia)</span>
+    </a>
+    <i class="bi bi-list toggle-sidebar-btn"></i>
+  </div>
+  <nav class="header-nav ms-auto">
+    <ul class="d-flex align-items-center">
+      <li class="nav-item dropdown pe-3">
+        <a class="nav-link nav-profile d-flex align-items-center pe-0" href="#" data-bs-toggle="dropdown">
+          <i class="bi bi-person"></i>
+          <span class="d-none d-md-block dropdown-toggle ps-2">User</span>
+        </a>
+        <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow profile">
+          <li>
+            <a class="dropdown-item d-flex align-items-center" href="#">
+              <i class="bi bi-box-arrow-right"></i>
+              <span>Sign Out</span>
+            </a>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ======= Sidebar ======= -->
+<aside id="sidebar" class="sidebar">
+  <ul class="sidebar-nav" id="sidebar-nav">
+    <li class="nav-item">
+      <a class="nav-link " href="index.html">
+        <i class="bi bi-grid"></i>
+        <span>Dashboard</span>
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link collapsed" data-bs-target="#components-nav" data-bs-toggle="collapse" href="#">
+        <i class="bi bi-menu-button-wide"></i><span>15th Finance Commission</span><i class="bi bi-chevron-down ms-auto"></i>
+      </a>
+      <ul id="components-nav" class="nav-subcontent collapse " data-bs-parent="#sidebar-nav">
+        <li>
+          <a href="Scematic_Report.html" class="nav-link">
+            <i class="bi bi-receipt-cutoff"></i><span>Scematic Report</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link collapsed" data-bs-target="#under-menu" data-bs-toggle="collapse">
+            <i class="bi bi-joystick"></i><span>MIS</span><i class="bi bi-chevron-down ms-auto"></i>
+          </a>
+          <ul id="under-menu" class="nav-content collapse" data-bs-parent="#components-nav">
+            <li>
+              <a href="#" class="nav-link">
+                <i class="bi bi-filter-left"></i><span>Zila Parishad</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-link">
+                <i class="bi bi-filter-left"></i><span>Panchayat Samiti</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-link">
+                <i class="bi bi-filter-left"></i><span>Gram Panchayat</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-link">
+                <i class="bi bi-filter-left"></i><span>Sectoral Report</span>
+              </a>
+            </li>
+          </ul>
+        </li> 
+        <li class="nav-item">
+          <a href="#" class="nav-link collapsed" data-bs-target="#under-menu2" data-bs-toggle="collapse">
+            <i class="bi bi-box-seam"></i><span>Project</span><i class="bi bi-chevron-down ms-auto"></i>
+          </a>
+          <ul id="under-menu2" class="nav-content collapse" data-bs-parent="#components-nav">
+            <li>
+              <a href="#" class="nav-link">
+                <i class="bi bi-filter-left"></i><span>Create Project</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-link">
+                <i class="bi bi-filter-left"></i><span>Edit Project</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-link">
+                <i class="bi bi-filter-left"></i><span>RA Bill</span>
+              </a>
+            </li>
+          </ul>
+        </li>         
+      </ul>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#">
+        <i class="bi bi-signpost-2"></i><span>Pathashree - 2023</span>
+      </a>        
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#">
+        <i class="bi bi-bag-plus"></i><span>Health Department</span>
+      </a>        
+    </li>
+  </ul>
+</aside>
+
+<main id="main" class="main">
+  <div class="pagetitle">
+    <h1>District Magistrate Office (Nadia)</h1>
+    <nav>
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">15th Finance Commission</a></li>
+        <li class="breadcrumb-item active">Scematic Report</li>
+      </ol>
+    </nav>
+  </div>
+  <div class="row mt-2">
+    <div class="col-lg-12">
+      <div class="card">
+        <div class="card-body">
+          <div class="row form-group">
+            <div class="col-lg-4">
+              <label>Choose a Scheme</label>
+              <select class="form-select" aria-label="Default select example">
+                <option selected="">Choose </option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+              </select>
+            </div>
+            <div class="col-lg-4">
+              <label>Financial Year</label>
+              <select class="form-select" aria-label="Default select example">
+                <option selected="">Choose </option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+              </select>
+            </div>
+            <div class="col-lg-4">
+              <label>Category</label>
+              <select class="form-select" aria-label="Default select example">
+                <option selected="">Choose </option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+              </select>
+            </div>
+          </div>
+          <div class="row form-group">
+            <div class="col-lg-4">
+              <label>Tender Done</label>
+              <select class="form-select" aria-label="Default select example">
+                <option selected="">Choose </option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+              </select>
+            </div>
+            <div class="col-lg-4">
+              <label>Work Older Issued</label>
+              <select class="form-select" aria-label="Default select example">
+                <option selected="">Choose </option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+              </select>
+            </div>
+            <div class="col-lg-4">
+              <label>Progress</label>
+              <select class="form-select" aria-label="Default select example">
+                <option selected="">Choose </option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+              </select>
+            </div>
+          </div>
+          <div class="row form-group">
+            <div class="col-lg-12 text-end">
+              <a class="btn btn-primary" href="#" role="button">Apply Filter</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row mt-2 mb-5">
+    <div class="col-lg-12">
+      <div class="card">
+        <div class="card-body my-3">
+          <h5 class="text-primary py-2">15th Finance Commission Scematic Report</h5>
+          <table id="" class="table table-striped table-bordered nowrap nest-table" style="width:100%">
+            <thead>
+              <tr>
+                <th>District</th>
+                <th>Total no of Scheme</th>
+                <th>Not Tendered</th>
+                <th>Tendered</th>
+                <th>Work order Issued</th>
+                <th>Completed</th>
+                <th>All Scheme Amount</th>
+                <th>Work Order All Amount</th>
+                <th>Financial Utilization</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                  <td>Nadia</td>
+                  <td>2277</td>
+                  <td>0</td>
+                  <td>2278</td>
+                  <td>2207</td>
+                  <td>1950</td>
+                  <td>24154705</td>
+                  <td>(0.00%)</td>
+                  <td>24154705 (100%)</td>
+              </tr>
+              <tr>
+                <th>Zila Parishad</th>
+                <th>Total no of Scheme</th>
+                <th>Not Tendered</th>
+                <th>Tendered</th>
+                <th>Work order Issued</th>
+                <th>Completed</th>
+                <th>All Scheme Amount</th>
+                <th>Work Order All Amount</th>
+                <th>Financial Utilization</th>
+              </tr>
+              <tr>
+                  <td>Nadia</td>
+                  <td> 2277 </td>
+                  <td>0</td>
+                  <td>2278</td>
+                  <td>2207</td>
+                  <td>1950</td>
+                  <td>24154705</td>
+                  <td>(0.00%)</td>
+                  <td>24154705 (100%)</td>
+              </tr>
+              <tr>
+                <th>Block</th>
+                <th>Total no of Scheme</th>
+                <th>Not Tendered</th>
+                <th>Tendered</th>
+                <th>Work order Issued</th>
+                <th>Completed</th>
+                <th>All Scheme Amount</th>
+                <th>Work Order All Amount</th>
+                <th>Financial Utilization</th>
+              </tr>
+              <tr data-bs-toggle="collapse" data-bs-target="#r1">
+                <td>Chapra <i class="bi bi-chevron-down"></i></td>
+                <td>352</td>
+                <td>0</td>
+                <td>352</td>
+                <td>350</td>
+                <td>323</td>
+                <td>13064079</td>
+                <td>12091457 (92.55%)</td>
+                <td>972622 (7.45%)</td>
+              </tr>
+              <tr class="collapse accordion-collapse" id="r1" data-bs-parent=".nest-table">
+                <td colspan="9">
+                  <table class="table table-striped table-bordered mb-0"> 
+                    <thead> 
+                      <tr> 
+                          <th>Panchayat Samiti</th> 
+                          <th>Total no of Scheme</th> 
+                          <th>Not Tendered</th>
+                          <th>Tendered</th>
+                          <th>Work order Issued</th>
+                          <th>Completed</th>
+                      </tr> 
+                    </thead> 
+                    <tbody> 
+                      <tr> 
+                          <td>Chapra</td> 
+                          <td>24</td> 
+                          <td>0</td> 
+                          <td>24</td> 
+                          <td>24</td> 
+                          <td>21</td> 
+                      </tr>
+                      <tr> 
+                          <th>Gram Panchayat</th> 
+                          <th>Total no of Scheme</th> 
+                          <th>Not Tendered</th>
+                          <th>Tendered</th>
+                          <th>Work order Issued</th>
+                          <th>Completed</th>
+                      </tr> 
+                      <tr> 
+                          <td>Chapra I</td> 
+                          <td>48</td> 
+                          <td>0</td> 
+                          <td>48</td> 
+                          <td>49</td> 
+                          <td>41</td> 
+                      </tr>
+                      <tr> 
+                          <td>Chapra II</td> 
+                          <td>46</td> 
+                          <td>0</td> 
+                          <td>46</td> 
+                          <td>45</td>
+                          <td>47</td>
+                      </tr>
+                  </tbody> 
+                </table> 
+                </td>
+              </tr>
+              <tr data-bs-toggle="collapse" data-bs-target="#r2">
+                <td>Kaliganj <i class="bi bi-chevron-down"></i></td>
+                <td>239</td>
+                <td>0</td>
+                <td>239</td>
+                <td>350</td>
+                <td>323</td>
+                <td>13064079</td>
+                <td>12091457 (92.55%)</td>
+                <td>972622 (7.45%)</td>
+              </tr>
+              <tr class="collapse accordion-collapse" id="r2" data-bs-parent=".nest-table">
+                <td colspan="9">
+                  <table class="table table-striped table-bordered mb-0"> 
+                    <thead> 
+                      <tr> 
+                          <th>Panchayat Samiti</th> 
+                          <th>Total no of Scheme</th> 
+                          <th>Not Tendered</th>
+                          <th>Tendered</th>
+                          <th>Work order Issued</th>
+                          <th>Completed</th>
+                      </tr> 
+                    </thead> 
+                    <tbody> 
+                      <tr> 
+                          <td>Kaliganj</td> 
+                          <td>24</td> 
+                          <td>0</td> 
+                          <td>24</td> 
+                          <td>24</td> 
+                          <td>21</td> 
+                      </tr>
+                      <tr> 
+                          <th>Gram Panchayat</th> 
+                          <th>Total no of Scheme</th> 
+                          <th>Not Tendered</th>
+                          <th>Tendered</th>
+                          <th>Work order Issued</th>
+                          <th>Completed</th>
+                      </tr> 
+                      <tr> 
+                          <td>Barachandghar</td> 
+                          <td>48</td> 
+                          <td>0</td> 
+                          <td>48</td> 
+                          <td>49</td> 
+                          <td>41</td> 
+                      </tr>
+                      <tr> 
+                          <td>Gobra</td> 
+                          <td>46</td> 
+                          <td>0</td> 
+                          <td>46</td> 
+                          <td>45</td>
+                          <td>47</td>
+                      </tr>
+                  </tbody> 
+                </table> 
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ======= Footer ======= -->
+<footer id="footer" class="footer">
+  <div class="copyright">
+    &copy; Copyright <strong><span>District Magistrate Office (Nadia)</span></strong>. All Rights Reserved
+  </div>
+  <div class="credits">
+    Designed by <a href="https://www.albatrossoft.com/">Albatross Software Service Pvt. Ltd.</a>
+  </div>
+</footer>
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<script src="assets/js/jquery-3.7.0.js"></script>
+<script src="assets/vendor/apexcharts/apexcharts.min.js"></script>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="assets/vendor/simple-datatables/simple-datatables.js"></script> -->
+<!-- ---datatable--- -->
+<script src="assets/js/jquery.dataTables.min.js"></script>
+<script src="assets/js/dataTables.bootstrap5.min.js"></script>
+<script src="assets/js/dataTables.responsive.min.js"></script>
+<script src="assets/js/responsive.bootstrap5.min.js"></script>
+<script>
+  new DataTable('#example', {
+      responsive: true
+  });
+</script>
+<!-- ---datatable--- -->
+<script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
